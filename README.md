@@ -1,6 +1,6 @@
 # tidy-downloads
 
-Sorts a messy Downloads folder into Images, Documents, Archives, Installers, Audio, Video, Code and Other. It shows a dry-run first and writes an undo file. One Python file, no dependencies, no background process.
+For anyone whose Downloads folder is a mess: it shows you exactly which files it would move into Images, Documents, Archives, Installers, Audio, Video, Code and Other, and touches nothing until you say `--apply`. It writes an undo file, so one command puts everything back. One Python file, no dependencies, no background process.
 
 ```
 python3 tidy_downloads.py ~/Downloads            # plan only, nothing moves
